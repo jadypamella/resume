@@ -516,6 +516,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .reel-toggle[hidden] { display: none; }
 .reel-viewport {
   overflow: hidden;
+  /* Room for the hover lift, which overflow would otherwise clip. */
+  padding-block: 8px;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
   mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
 }
