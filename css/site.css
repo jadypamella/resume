@@ -503,7 +503,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .faq-item { background: var(--ink); padding: 1.25rem 0; display: grid; gap: .5rem; }
 .faq-item h3 { font-size: 1.25rem; font-weight: 800; color: var(--cream); }
 .faq-item p { color: var(--muted); max-width: 70ch; }
-@media (min-width: 900px) { .faq { grid-template-columns: repeat(2, 1fr); } .faq-item { padding: 1.5rem 1.5rem 1.5rem 0; } .faq-item:nth-child(even) { padding-left: 1.5rem; } .faq-item:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (min-width: 900px) { .faq { grid-template-columns: repeat(2, 1fr); } .faq-item { padding: 1.5rem 1.5rem 1.5rem 0; } .faq-item:nth-child(even) { padding-left: 1.5rem; } .faq-item:last-child:nth-child(odd) { grid-column: 1 / -1; } .faq-item:last-child:nth-child(odd) p { max-width: none; } }
 
 /* ---------- Freelance carousel: an endless reel of site screenshots */
 .reel-head { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
