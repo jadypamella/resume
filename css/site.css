@@ -498,6 +498,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .lang-switch a:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
 .lang-switch [aria-current] { color: var(--text); text-decoration: underline; text-decoration-color: var(--coral); text-underline-offset: 4px; }
 
+/* ---------- FAQ: each question is a heading with its answer right below, so search and answer engines can lift it. */
+.faq { display: grid; gap: 1px; background: var(--line); border-block: 1px solid var(--line); }
+.faq-item { background: var(--ink); padding: 1.25rem 0; display: grid; gap: .5rem; }
+.faq-item h3 { font-size: 1.25rem; font-weight: 800; color: var(--cream); }
+.faq-item p { color: var(--muted); max-width: 70ch; }
+@media (min-width: 900px) { .faq { grid-template-columns: repeat(2, 1fr); } .faq-item { padding: 1.5rem 1.5rem 1.5rem 0; } .faq-item:nth-child(even) { padding-left: 1.5rem; } .faq-item:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+
 /* ---------- Freelance carousel: an endless reel of site screenshots */
 .reel-head { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
 .reel-toggle { background: transparent; cursor: pointer; }
