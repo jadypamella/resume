@@ -7,22 +7,28 @@
 
 ## Featured Projects
 - Digital Twins for District Cooling (SWiM): PhD Research, Aarhus University. In progress since August 2026.
-- FactOrFakeAI: AI Literacy and Content Authenticity. Educational posts on Instagram and TikTok as @factororfakeai.
+- [AI Safety Aarhus](https://aisafetyaarhus.github.io/): AI safety group Jady founded and organises in Aarhus, open to students from any field. First meeting planned for spring 2027.
 - LabRisk: Cybersecurity and Risk Lab, University of Brasília. Paper published in Computers and Security, Elsevier, 2025, with the open dataset on IEEE DataPort.
 - Tree++: Climate Tech. 1,000+ trees planted across 10 countries.
 
 ## Freelance Projects
-Websites Jady designed and built for clients:
+Websites, products and advisory work by Jady:
+- [AI Safety Aarhus](https://aisafetyaarhus.github.io/): AI safety community, Aarhus
+- [FactOrFakeAI](https://www.tiktok.com/@factororfakeai): AI literacy posts on Instagram and TikTok
 - [Alla Ska Få Mat](https://allaskafamat.se/): food charity, Sweden
 - [LabRisk](https://labrisk.unb.br/): research lab, University of Brasília
 - [Rafael Rabelo Nunes](https://rafael.rabelo.org/): academic website
 - [Jady & Luis](https://jelender.com/): wedding website
-- [IBEPES](https://www.ibepes.org.br/): research institute, WordPress theme
+- [IBEPES](https://www.ibepes.org.br/): social research institute
 - [Prêmio Infosfera](https://premio.infosfera.inf.br/): public-sector information award
 - [DevOpsDays Brasília](https://devopsdaysbsb.com.br/): community conference
 - [Insphas](https://www.insphas.com.br/): psychology institute
 - [Tree++](https://treepp.org/): reforestation non-profit
 - [SoiQet](https://soiqet.com/): AI social media platform
+- AI Audit and Security Advisory: independent consulting, anonymised by NDA
+
+## Services
+Websites, logos and branding, social media posts, AI assistants, automations and audits of AI and security.
 
 ## Writing
 - [Quantum Computing: What’s the Fuss About](https://jadypamella.com/blog/quantum-computing-whats-the-fuss-about/)
