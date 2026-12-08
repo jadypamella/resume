@@ -161,8 +161,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .section { padding: var(--block) 0 0; }
 .section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 2rem; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
 .section-head h2 { font-size: clamp(2.5rem, 5.5vw, 4.5rem); font-weight: 800; color: var(--cream); }
-.section-head.sub { margin-top: clamp(3rem, 6vw, 5rem); margin-bottom: 1rem; }
-.h-sub { font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 800; color: var(--cream); }
 .intro { max-width: none; color: var(--muted); font-size: 1.0625rem; }
 
 /* ---------- Hero */
@@ -252,13 +250,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .project-media { aspect-ratio: 5 / 4; }
 }
 
-.minis { display: grid; gap: 1px; background: var(--line); border-block: 1px solid var(--line); grid-template-columns: 1fr; }
-.mini { background: var(--ink); padding: 1rem 0; }
-.mini h4 { font-size: 1.25rem; font-weight: 800; color: var(--cream); }
-.mini .project-type { margin-top: .25rem; }
-.mini .links { margin-top: .25rem; }
-@media (min-width: 700px) { .minis { grid-template-columns: repeat(2, 1fr); } .mini { padding: 1rem 1.25rem; } }
-@media (min-width: 1100px) { .minis { grid-template-columns: repeat(3, 1fr); } }
 
 /* ---------- Hackathons: stacked words */
 .stack { margin-top: 2rem; border-top: 1px solid var(--line); }
@@ -481,9 +472,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .menu-toggle { order: 4; }
 .brand { order: 1; margin-right: auto; }
 
-.mini { display: grid; grid-template-columns: 48px 1fr; column-gap: 1rem; align-content: start; }
-.mini > :not(.mini-logo) { grid-column: 2; }
-.mini-logo { grid-row: 1 / span 4; width: 48px; height: 48px; object-fit: contain; background: #fff; border-radius: 10px; padding: 4px; }
 
 
 .site-footer .motto { font-size: .875rem; max-width: none; }
@@ -523,18 +511,20 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .reel-track { display: flex; width: max-content; animation: slide 70s linear infinite; }
 .reel:hover .reel-track, .reel:focus-within .reel-track, .freelance[data-paused="true"] .reel-track { animation-play-state: paused; }
-.reel-set { display: flex; gap: clamp(1rem, 2vw, 1.5rem); padding-right: clamp(1rem, 2vw, 1.5rem); }
+.reel-set { display: flex; align-items: flex-start; gap: clamp(1rem, 2vw, 1.5rem); padding-right: clamp(1rem, 2vw, 1.5rem); }
 .reel-card { flex: none; width: clamp(260px, 30vw, 400px); }
-.reel-card a {
-  display: grid; gap: .35rem; padding: .75rem .75rem 1rem; text-decoration: none; color: var(--text);
+.reel-box {
+  display: grid; gap: .35rem; padding: .75rem .75rem 1rem;
   background: var(--ink-2); border: 1px solid var(--line); border-radius: var(--radius);
   transition: border-color var(--t), transform var(--t);
 }
-.reel-card a:hover { border-color: var(--coral); transform: translateY(-4px); }
+.reel-box:hover { border-color: var(--coral); transform: translateY(-4px); }
+.reel-link { display: grid; gap: .35rem; text-decoration: none; color: var(--text); }
+.reel-box .more-body { font-size: .9375rem; }
 .reel-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: calc(var(--radius) - 6px); background: #fff; margin-bottom: .5rem; }
 .reel-name { display: inline-flex; align-items: center; gap: .35rem; font-size: 1.125rem; font-weight: 800; color: var(--cream); }
 .reel-name svg { color: var(--coral); transition: transform var(--t); }
-.reel-card a:hover .reel-name svg { transform: translate(2px, -2px); }
+.reel-link:hover .reel-name svg { transform: translate(2px, -2px); }
 .reel-type { color: var(--muted); font-size: .875rem; }
 
 /* Without motion the reel becomes a row the visitor scrolls by hand. */
@@ -542,7 +532,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .reel-viewport { overflow-x: auto; scroll-snap-type: x mandatory; -webkit-mask-image: none; mask-image: none; padding: 0 var(--gutter) 1rem; }
   .reel-card { scroll-snap-align: start; }
   .reel-copy, .reel-toggle { display: none; }
-  .reel-card a:hover { transform: none; }
+  .reel-box:hover { transform: none; }
 }
 
 /* Quote band: the brand fill of the Featured Work tiles. All its text is large and bold, since white on it is 4.3:1. */
