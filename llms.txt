@@ -31,9 +31,9 @@ Websites, products and advisory work by Jady:
 Websites, logos and branding, social media posts, AI assistants, automations and audits of AI and security.
 
 ## Writing
-- [Quantum Computing: What’s the Fuss About](https://jadypamella.com/blog/quantum-computing-whats-the-fuss-about/)
+- [Quantum Computing: What’s the Fuss About?](https://jadypamella.com/blog/quantum-computing-whats-the-fuss-about/)
 - [BrandLens: Brand Sentiment Analysis Using BERT](https://jadypamella.com/blog/brandlens-brand-sentiment-analysis-using-bert/)
-- [What Do You Need to Know About Erlang](https://jadypamella.com/blog/what-do-you-need-to-know-about-erlang/)
+- [What Do You Need to Know About Erlang?](https://jadypamella.com/blog/what-do-you-need-to-know-about-erlang/)
 
 ## Contact
 - Email: hello@jadypamella.com
